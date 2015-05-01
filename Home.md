@@ -7,7 +7,7 @@ Temporarily we can disable the CORS restriction by launching chrome with the fol
 
 ` chrome.exe --disable-web-security`
 
-> **You need to kill all the chrome processes before launching with this flag. Otherwise the flag wont work and you wont be able to make call the Redmine API from Lazymine.**
+> **You need to kill all the chrome processes before launching with this flag. Otherwise the flag wont work and you wont be able to call the Redmine API from Lazymine.**
 
 Once you launch the browser in `disabled web security` mode, you can simple double click and open the `index.html` file from the `dist` folder and start playing.
 
